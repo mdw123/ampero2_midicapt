@@ -7,6 +7,14 @@ This project contains a MIDI Captain Mini 6 supersetup configuration targeting a
 - **Controller**: MIDI Captain Mini 6
 - **Target**: Hotone Ampero 2 Stomp
 
+## Supersetup Config Conventions
+
+- `ledcolor0` sets the boot/default LED state (before any press) — use this to set default selection in a `[select]` group
+- `ledmode = [select]` provides mutual exclusion across buttons on the same page that share this mode (last pressed lights up, others go dark)
+- `keytimes = [N]` cycles through N states; `ledcolor1`…`ledcolorN` and `short_dw1`…`short_dwN` map to each state
+- Segment 3 of a 3-segment LED can be forced dark by setting it to `[0x000000]` in all ledcolor entries
+- All MIDI commands use channel 1: `[1][CC][cc#][value]`
+
 ## MIDI Configuration
 
 - All messages sent on **channel 1**
