@@ -1,5 +1,5 @@
 [GlobalSetup]
-page_name = [DSPn1]
+page_name = [Play]
 ledbright = [80]
 screenbright = [80]
 long_press_timing = [1]
@@ -12,17 +12,17 @@ display_number_ABC = [abc4]
 display_bank_offset = [1]
 pc_open_num = [0]
 PC_Bank_Select = [1]
-PC_group_0 = 
-PC_group_1 = 
-PC_group_2 = 
-PC_group_3 = 
-PC_group_4 = 
-PC_group_5 = 
-PC_group_6 = 
-PC_group_7 = 
-PC_group_8 = 
-PC_group_9 = 
-CC_value_gropnumber = 
+PC_group_0 =
+PC_group_1 =
+PC_group_2 =
+PC_group_3 =
+PC_group_4 =
+PC_group_5 =
+PC_group_6 =
+PC_group_7 =
+PC_group_8 =
+PC_group_9 =
+CC_value_gropnumber =
 tapcountMIN = [20]
 tapcountMAX = [200]
 midithrough = [on]
@@ -42,63 +42,51 @@ exp2_max = [127]
 
 [key1]
 keytimes = [1]
-ledmode = [select]
-ledcolor0 = [0x00FFFF][0x00FFFF][0x00FFFF]
-
-ledcolor1 = [0x00FFFF][0x00FFFF][0x00FFFF]
-short_dw1_name = []
-short_dw1 = [1][PC][auto0][-]
+ledmode = [normal]
+ledcolor0 = [0xFFFF00][0xFFFF00][0xFFFF00]
+ledcolor1 = [0xFFFF00][0xFFFF00][0xFFFF00]
+short_dw1_name = [Bank-]
+short_dw1 = [1][CC][22][127]
 
 [key2]
 keytimes = [1]
-ledmode = [select]
-ledcolor0 = [0x00FFFF][0x00FFFF][0x00FFFF]
-
-
-ledcolor1 = [0x00FFFF][0x00FFFF][0x00FFFF]
-short_up1_name = []
-short_up1 = [1][PC][auto1][-]
+ledmode = [normal]
+ledcolor0 = [0xFFFF00][0xFFFF00][0xFFFF00]
+ledcolor1 = [0xFFFF00][0xFFFF00][0xFFFF00]
+short_dw1_name = [Bank+]
+short_dw1 = [1][CC][23][127]
 
 [key3]
-keytimes = [1]
+keytimes = [2]
 ledmode = [normal]
-ledcolor0 = [0xCCCCCC][0xCCCCCC][0xCCCCCC]
-
-
-ledcolor1 = [0xCCCCCC][0xCCCCCC][0xCCCCCC]
-short_dw1_name = [BANK_+]
-short_dw1 = [1][PC][bank_inc][-]
-long1_name = []
-long1 = [preset][value_inc]
+ledcolor0 = [0x000000][0xFF00FF][0x000000]
+ledcolor1 = [0xFF00FF][0x000000][0x000000]
+short_dw1_name = [Tuner On]
+short_dw1 = [1][CC][60][127]
+ledcolor2 = [0x000000][0xFF00FF][0x000000]
+short_dw2_name = [Tuner Off]
+short_dw2 = [1][CC][60][0]
 
 [keyA]
 keytimes = [1]
 ledmode = [select]
-ledcolor0 = [0x00FFFF][0x00FFFF][0x00FFFF]
-
-
-ledcolor1 = [0x00FFFF][0x00FFFF][0x00FFFF]
-short_up1_name = []
-short_up1 = [1][PC][auto2][-]
+ledcolor0 = [0xFF0000][0xFF0000][0xFF0000]
+ledcolor1 = [0xFF0000][0xFF0000][0xFF0000]
+short_dw1_name = [Scene 1]
+short_dw1 = [1][CC][25][1]
 
 [keyB]
 keytimes = [1]
 ledmode = [select]
-ledcolor0 = [0x00FFFF][0x00FFFF][0x00FFFF]
-
-
-ledcolor1 = [0x00FFFF][0x00FFFF][0x00FFFF]
-short_up1_name = []
-short_up1 = [1][PC][auto3][-]
+ledcolor0 = [0x000000][0x000000][0x000000]
+ledcolor1 = [0xFF0000][0xFF0000][0xFF0000]
+short_dw1_name = [Scene 2]
+short_dw1 = [1][CC][25][2]
 
 [keyC]
 keytimes = [1]
-ledmode = [normal]
-ledcolor0 = [0xCCCCCC][0xCCCCCC][0xCCCCCC]
-
-
-ledcolor1 = [0xCCCCCC][0xCCCCCC][0xCCCCCC]
-short_dw1_name = [BANK_-]
-short_dw1 = [1][PC][bank_dec][-]
-long1_name = []
-long1 = [preset][value_dec]
+ledmode = [select]
+ledcolor0 = [0x000000][0x000000][0x000000]
+ledcolor1 = [0xFF0000][0xFF0000][0xFF0000]
+short_dw1_name = [Scene 3]
+short_dw1 = [1][CC][25][3]
