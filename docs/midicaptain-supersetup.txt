@@ -1,0 +1,259 @@
+1
+
+Contents
+Overview ........................................................................................................................................... 4
+Enter USB Setup Mode...................................................................................................................... 6
+Keywords and Configuration Explanation for Super Mode ............................................................... 8
+MODE Concept for MIDI Captain ONE/DUO ............................................................................. 8
+PAGE Concept for MIDI Captain 4/6/10 switch versions ........................................................... 9
+Explanation of Keywords and Configuration Content ............................................................. 11
+[globalsetup] Device Global Settings ............................................................................... 11
+display_pc_offset = [0] ............................................................................................ 12
+long_press_timing = [1]........................................................................................... 12
+ledbright = [30] ........................................................................................................ 13
+screenbright = [80] .................................................................................................. 13
+midithrough = [off] .................................................................................................. 14
+darkfonts = [off]....................................................................................................... 14
+display_number_ABC = [123] .................................................................................. 14
+display_bank_offset = [1] ........................................................................................ 14
+wallpaper = [wp2] ................................................................................................... 14
+[ PAGE] Name Setting ...................................................................................................... 15
+page_name = [NAME] ............................................................................................. 15
+[keyX ] Button Setting ...................................................................................................... 15
+[1][PC][inc1][-] ......................................................................................................... 17
+[1][PC][dec1][-]........................................................................................................ 18
+[1][PC][random][-] ................................................................................................... 18
+keytimes = [4] .......................................................................................................... 19
+ledmode = [normal] ................................................................................................ 19
+ledcolorX = [0xff0000][ 0x00ff00][ 0x0000ff] .......................................................... 21
+Color ValueLookup Table ......................................................................................... 21
+short_dwX = [ ][ ][ ][ ] [ ][ ][ ][ ] … ............................................................................ 22
+Note Pitch Lookup Table.......................................................................................... 23
+short_upX = [ ][ ][ ][ ] [ ][ ][ ][ ] … ............................................................................. 24
+long1 = [1][PC][dec1][-] [1][NT][77][127]................................................................ 25
+long_up1 = [1][CC][5][127]...................................................................................... 25
+Key Configuration Function Summary ............................................................................. 25
+HID Keyboard and Mouse Simulation Function Configuration........................................ 27
+short_dw1 = [-][HID][-][A] ....................................................................................... 27
+HID Command Table................................................................................................ 27
+short_dw1 = [-][HID][Ctrl][C]................................................................................... 29
+short_dw1 = [-][HID][-][Mouse_L] .......................................................................... 29
+short_dw1 = [-][HID][Ctrl][A] [-][HID][-][Space] [-][HID][Ctrl][C]….......................... 30
+HID Function Precautions ........................................................................................ 30
+Typical Configuration Examples ...................................................................................................... 31
+Example 1: Two Buttons for PC Increment and Decrement ............................................ 31
+Example2 CC Toggle Command ....................................................................................... 32
+2
+
+Example3 Single Button PC Increment and Decrement .................................................. 33
+Example4 Multi-State Button Cycling .............................................................................. 33
+Example5 Multi-command Multi-host Device Control .................................................... 34
+Example6 Single Key Chord Command Execution ........................................................... 35
+Example7 Press and Hold Momentary Control ............................................................... 36
+Example8 Keyboard Page Scrolling Simulation ............................................................... 37
+Example9 Mouse Click Simulation .................................................................................. 38
+Add page pages ............................................................................................................................... 38
+Controlling page increment and decrement with external commands .......................................... 39
+CC 20 xx (where xx is between0and the Max page)........................................................ 39
+Follow and Contact Us .................................................................................................................... 39
+
+3
+
+Overview
+
+4
+
+⚫
+⚫
+
+⚫
+
+5
+
+⚫
+
+⚫
+
+Enter USB Setup Mode
+
+6
+
+7
+
+Keywords and Configuration Explanation for
+Super Mode
+MODE Concept for MIDI Captain ONE/DUO
+
+8
+
+PAGE Concept for MIDI Captain 4/6/10 switch versions
+
+9
+
+10
+
+Explanation of Keywords and Configuration Content
+
+[globalsetup] Device Global Settings
+
+11
+
+display_pc_offset = [0]
+
+long_press_timing = [1]
+
+12
+
+ledbright = [30]
+
+screenbright = [80]
+13
+
+midithrough = [off]
+
+darkfonts = [off]
+
+display_number_ABC = [123]
+
+display_bank_offset = [1]
+
+wallpaper = [wp2]
+
+14
+
+[PAGE] Name Setting
+page_name = [NAME]
+
+[keyX] Setting
+
+15
+
+16
+
+[1][PC][inc1][-]
+
+17
+
+[1][PC][dec1][-]
+
+[1][PC][random][-]
+
+18
+
+keytimes = [4]
+
+ledmode = [normal]
+19
+
+20
+
+ledcolorX = [0xff0000][ 0x00ff00][ 0x0000ff]
+
+Color Value Lookup Table
+
+21
+
+short_dwX = [ ][ ][ ][ ] [ ][ ][ ][ ] …
+
+22
+
+Note Pitch Lookup Table
+
+23
+
+short_upX = [ ][ ][ ][ ] [ ][ ][ ][ ] …
+
+24
+
+long1 = [1][PC][dec1][-] [1][NT][77][127]
+
+long_up1 = [1][CC][5][127]
+
+Key Configuration Function Summary
+
+⚫
+
+25
+
+⚫
+
+⚫
+
+⚫
+⚫
+
+⚫
+
+26
+
+HID Keyboard and Mouse Simulation Function Configuration
+
+short_dw1 = [-][HID][-][A]
+
+HID Command Table
+
+27
+
+28
+
+short_dw1 = [-][HID][Ctrl][C]
+
+short_dw1 = [-][HID][-][Mouse_L]
+
+29
+
+short_dw1 = [-][HID][Ctrl][A] [-][HID][-][Space] [-][HID][Ctrl][C]…
+
+HID Function Precautions
+
+30
+
+Typical Configuration Examples
+Example 1: Two Buttons for PC Increment and Decrement
+
+31
+
+Example2 CC Toggle Command
+
+32
+
+Example3 Single Button PC Increment and Decrement
+
+Example4 Multi-State Button Cycling
+
+33
+
+Example5 Multi-commands Multi-host Devices Control
+
+34
+
+Example6 Single Key Chord Command Execution
+
+35
+
+Example7 Press and Hold Momentary Control
+
+36
+
+Example8 Keyboard Page Scrolling Simulation
+
+37
+
+Example9 Mouse Click Simulation
+
+Add PAGEs
+
+38
+
+Controlling page increment and decrement
+with external controllers
+
+CC 20 xx (where xx is between0and the Max page)
+
+Follow and Contact Us
+
+39
+
+40
+
+

@@ -1,0 +1,364 @@
+MIDI Control Information List
+
+※※In the interest of product improvement, the specifications and/or the content of products (including but not limited to appearances, packaging design, manual
+content, accessories, size, parameters and display screen), are subject to change without prior notice. Please check with local supplier for exact offers. Specifications
+and features (including but not limited to appearances, colors and size) may vary by model owing to environmental factors, and all images are illustrative.
+
+1
+
+CC#
+
+Value
+
+0
+
+0-2
+
+7
+11
+
+0-100
+0-127
+
+13
+
+0-127
+
+16
+
+0-127
+
+17
+
+0-127
+
+18
+
+0-127
+
+19
+
+0-127
+
+20
+
+0-127
+
+21
+
+0-127
+
+22
+23
+24
+
+0-127
+0-127
+0-127
+
+25
+
+1-4
+
+26
+27
+
+0-127
+0-127
+
+28
+
+0-127
+
+Description
+Bank MSB:
+P01-1~P32-4: CC 0=0, PC=0-127
+P33-1~P64-4: CC 0=1, PC=0-127
+P65-1~P75-4: CC 0=2, PC=0-43
+Patch Volume
+Expression Pedal (EXP 3)
+EXP 1/2 Switch:
+0-63: Off
+64-127: On
+Quick Access Para 1
+Quick Access Para 1 parameter
+adjustment:
+0-63: Turn down by 1 step
+64-127: Turn up by 1 step
+Quick Access Para 2
+Quick Access Para 2 parameter
+Main Menu only
+adjustment:
+0-63: Turn down by 1 step
+64-127: Turn up by 1 step
+Quick Access Para 3
+Quick Access Para 3 parameter
+adjustment:
+0-63: Turn down by 1 step
+64-127: Turn up by 1 step
+Bank Bank +
+Pre-Select Menu
+Choose a scene in the current patch:
+1: Scene 1
+2: Scene 2
+3: Scene 3
+4: Scene 4
+Patch Patch +
+Unit Mode:
+0-63: Patch Mode
+64-127: Stomp Mode
+
+1
+
+CC#
+
+Value
+
+29
+
+0-127
+
+36
+
+0-127
+
+37
+
+0-127
+
+38
+39
+
+1-100
+0-100
+
+48
+
+0-127
+
+49
+
+0-127
+
+50
+
+0-127
+
+51
+
+0-127
+
+52
+
+0-127
+
+53
+
+0-127
+
+54
+
+0-127
+
+55
+
+0-127
+
+56
+
+0-127
+
+Description
+Main Display Mode:
+0-63: Mode 1 (Patch Mode) or Footswitch (Stomp Mode)
+64-127: Mode 2 (Patch Mode) or FX Chain (Stomp Mode)
+Drum Machine Menu On/Off:
+0-63: Off
+64-127: On
+Drum Machine Play/Stop:
+0-63: Stop
+64-127: Play
+Drum Machine Rhythm Type
+Drum Machine Volume
+Slot A1 On/Off:
+0-63: Off
+64-127: On
+Slot A2 On/Off:
+0-63: Off
+64-127: On
+Slot A3 On/Off:
+0-63: Off
+64-127: On
+Slot A4 On/Off:
+0-63: Off
+64-127: On
+Slot A5 On/Off:
+0-63: Off
+64-127: On
+Slot A6 On/Off:
+0-63: Off
+64-127: On
+Slot B1 On/Off:
+0-63: Off
+64-127: On
+Slot B2 On/Off:
+0-63: Off
+64-127: On
+Slot B3 On/Off:
+0-63: Off
+64-127: On
+
+2
+
+CC#
+
+Value
+
+57
+
+0-127
+
+58
+
+0-127
+
+59
+
+0-127
+
+60
+
+0-127
+
+62
+
+0-127
+
+63
+
+0-127
+
+64
+
+0-127
+
+65
+
+0-127
+
+66
+
+0-127
+
+67
+68
+69
+70
+
+0-127
+0-127
+0-100
+0-100
+
+71
+
+0-127
+
+72
+
+0-127
+
+74
+
+0-2
+
+Description
+Slot B4 On/Off:
+0-63: Off
+64-127: On
+Slot B5 On/Off:
+0-63: Off
+64-127: On
+Slot B6 On/Off:
+0-63: Off
+64-127: On
+Tuner On/Off:
+0-63: Off
+64-127: On
+Looper Menu On/Off
+0-63: Off
+64-127: On
+Looper Rec/Overdub
+Looper Play/Stop
+0-63: Stop
+64-127: Play
+Looper Speed
+0-63: 1/2 Speed
+64-127: Normal
+Looper Playback
+0-63: Reverse
+64-127: Normal
+Looper Undo/Redo
+Looper Clear
+Looper Rec Level
+Looper Loop Level
+Looper Pre/Post
+0-63: Post
+64-127: Pre
+Looper A/B Chain
+0-63: Chain A
+64-127: Chain B
+Tempo MSB
+CC74=0, CC75=40-127: 40BPM-127BPM
+CC74=1, CC75=0-127: 128BPM-255BPM
+CC74=2, CC75=0-44: 256BPM-300BPM
+
+3
+
+CC#
+
+Value
+
+Description
+
+75
+76
+
+0-127
+0-127
+
+77
+
+0-127
+
+78
+
+0-2
+
+79
+80
+81
+82
+
+0-127
+0-127
+0-127
+0-127
+
+Tempo LSB
+Tap Tempo
+Screen Lock/Unlock
+Lock: 0-63
+Unlock: 64-127
+Unit Engage/Bypass
+0: Analog Bypass
+1: DSP Bypass
+2: Engage
+FS 1 Effect Slot On/Off
+FS 2 Effect Slot On/Off
+FS 3 Effect Slot On/Off
+FS 4 Effect Slot On/Off
+
+4
+
+
