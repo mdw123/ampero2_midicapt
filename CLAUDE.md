@@ -7,6 +7,11 @@ This project contains a MIDI Captain Mini 6 supersetup configuration targeting a
 - **Controller**: MIDI Captain Mini 6
 - **Target**: Hotone Ampero 2 Stomp
 
+## MIDI Configuration
+
+- All messages sent on **channel 1**
+- Ampero 2 currently receives on **Omni** (default) — may be locked to channel 1 in the future
+
 ## Reference Docs
 
 - `docs/midicaptain-supersetup.txt` — MIDI Captain supersetup/super mode documentation (keywords, globalsetup, page config, button actions)
